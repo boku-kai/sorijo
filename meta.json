@@ -1,0 +1,31 @@
+{
+ "id": "w201",
+ "repo": "sorijo",
+ "repository": "https://github.com/boku-kai/sorijo",
+ "title": "送梨帖",
+ "writer": "王献之",
+ "script": "行書",
+ "era": "東晋",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E9%80%81%E6%A2%A8%E5%B8%96_%E6%9F%B3%E5%85%AC%E6%9D%83%E8%B7%8B.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/d/de/%E9%80%81%E6%A2%A8%E5%B8%96_%E6%9F%B3%E5%85%AC%E6%9D%83%E8%B7%8B.jpg",
+   "width": 2800,
+   "height": 3432,
+   "license": "Public domain",
+   "artist": "Liu Gongquan",
+   "credit": "http://g2.ltfc.net/view/SUHA/61d47f6c538d6e257bb4d8bf",
+   "description": "​唐柳公权跋于晋王献之《送梨帖》后。",
+   "date": "0828"
+  }
+ ],
+ "books": []
+}
